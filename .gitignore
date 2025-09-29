@@ -1,0 +1,22 @@
+# Flutter
+**/build/
+**/.dart_tool/
+**/pubspec.lock
+.idea/
+*.iml
+
+# Go
+/bin/
+*.exe
+*.log
+*.out
+
+# Node / Vue
+node_modules/
+dist/
+npm-debug.log
+yarn-error.log
+
+# General
+.DS_Store
+.env
