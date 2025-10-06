@@ -1,0 +1,13 @@
+services:
+  db:
+    image: postgres:15
+    container_name: foodymerce-db
+    environment:
+      POSTGRES_USER: abrar_x
+      POSTGRES_PASSWORD: xdragonx
+      POSTGRES_DB: foodymercedb
+
+    ports:
+      - "5432:5432"
+    volumes:
+      - db_data:/var/lib/postgressql/data

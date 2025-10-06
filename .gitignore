@@ -1,17 +1,23 @@
-# Go
-Backbone/bin/
-Backbone/vendor/
-Backbone/*.exe
-Backbone/*.log
+# Root ignore
+.DS_Store
+.env
+node_modules
+/build
+/dist
+*.log
 
-# Flutter
-face/app/build/
-face/app/.dart_tool/
-face/app/.packages
-face/app/.flutter-plugins
-face/app/.idea/
-face/app/.vscode/
+# Go
+/backbone/vendor
+/backbone/bin
+**/*.exe
+**/*.test
 
 # Vue / Node
-face/website/node_modules/
-face/website/dist/
+/face/web/node_modules
+/face/web/dist
+
+# Flutter / Dart
+/face/app/.dart_tool
+/face/app/build
+/face/app/.flutter-plugins
+/face/app/.flutter-plugins-dependencies
