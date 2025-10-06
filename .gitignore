@@ -1,22 +1,17 @@
-# Flutter
-**/build/
-**/.dart_tool/
-**/pubspec.lock
-.idea/
-*.iml
-
 # Go
-/bin/
-*.exe
-*.log
-*.out
+Backbone/bin/
+Backbone/vendor/
+Backbone/*.exe
+Backbone/*.log
 
-# Node / Vue
-node_modules/
-dist/
-npm-debug.log
-yarn-error.log
+# Flutter
+face/app/build/
+face/app/.dart_tool/
+face/app/.packages
+face/app/.flutter-plugins
+face/app/.idea/
+face/app/.vscode/
 
-# General
-.DS_Store
-.env
+# Vue / Node
+face/website/node_modules/
+face/website/dist/
